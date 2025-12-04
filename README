@@ -1,0 +1,32 @@
+1. Use this template → Create new repo
+2. git clone
+3. cd frontend → npm install → npm run dev
+4. cd backend → npm install → npm run dev
+
+
+✔ express
+npm install express
+
+✔ cors
+npm install cors
+
+✔ dotenv
+npm install dotenv
+
+✔ nodemon (в dev)
+npm install nodemon --save-dev
+
+(опціонально) multer — якщо будеш робити форми з файлами
+npm install multer
+
+(опціонально) aws-sdk — якщо будеш працювати з S3
+npm install aws-sdk
+
+(опціонально) mongoose — якщо буде MongoDB
+npm install mongoose
+
+Відправка email
+npm install nodemailer
+
+JWT авторизація
+npm install jsonwebtoken bcrypt
